@@ -9,20 +9,22 @@
     <link rel="stylesheet"href="CSS/style.css"> 
 </head> 
 <body> 
-    <h1>Contact Us</h1> 
+    <h1>Contact Us</h1> <!--nav bar to switch between pages-->
         <nav>
             <a href="index.html" class="nav-btn">Home</a>
             <a href="about.html" class="nav-btn">About</a>
             <a href="contact.html" class="nav-btn">Contact</a>
         </nav>
-    
+    <!--contact form with java script validation on submit-->
     <form id="contactForm" onsubmit="return validateForm()">
+        <!--name input field
+        -->
         <label for="name">Name:</label><br>
         <input type="text" id="name" name="name" required><br><br>
 
         <label for="email">Email Address:</label><br>
         <input type="email" id="email" name="email" required><br><br>
-
+        <!--dropdown menu for choosing a salon service option-->
         <label for="service">Service:</label><br>
         <select id="service" name="service" required>
             <option value="">Select a service</option>
@@ -31,7 +33,7 @@
             <option value="Makeup">Makeup</option>
             <option value="Other">Other</option>
         </select><br><br>
-
+        <!--dropdown menu for choosing the reason for contact-->
         <label for="inquiry">Inquiry Type:</label><br>
         <select id="inquiry" name="inquiry" required>
             <option value="">Select inquiry type</option>
@@ -39,16 +41,17 @@
             <option value="product recommendations">Product Recommendations</option>
             <option value="general questions">General Questions</option>
         </select><br><br>
-
+        <!--text area for additional extra details or message-->
         <label for="details">Additional Details:</label><br>
         <textarea id="details" name="details" rows="4" required></textarea><br><br>
-
+        <!--Submit button-->
         <button type="submit" class="but">Submit</button>
         
     </form>
-
+    <!-- js form validation-->
     <script>
-        function validateForm() {
+        function validateForm() { 
+            //get the values typed by user
             var name = document.getElementById("name").value;
             var details = document.getElementById("details").value;
 
